@@ -1,0 +1,565 @@
+{
+  "version": "v1.0.0",
+  "builtAt": "2026-12-08T19:49:37.779Z",
+  "publisher": "Tim Pengelola Data PWK ITS",
+  "note": "Perbaikan pratinjau SVG Pola Ruang & Struktur Ruang (light & dark)",
+  "previousVersion": "v1.0.0",
+  "passed": true,
+  "summary": {
+    "totalLayers": 20,
+    "passedLayers": 20,
+    "failedLayers": 0,
+    "totalFeatures": 13997,
+    "searchEntries": 5291,
+    "areasCount": 56
+  },
+  "layers": [
+    {
+      "id": "sr-industri-perikanan",
+      "title": "Industri & Pelabuhan Perikanan",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 9,
+      "keptCount": 9,
+      "previousCount": 9,
+      "countDelta": 0,
+      "classCounts": {
+        "Pengalengan Ikan": 1,
+        "Pembekuan Ikan": 1,
+        "Pusat Pengolahan Hasil Perikanan": 4,
+        "PPP": 1,
+        "PPI": 1,
+        "Sarana Produksi Perikanan": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.631863,
+        -8.43477,
+        112.782643,
+        -8.373002
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "sr-knmp",
+      "title": "Kampung Nelayan Merah Putih (KNMP)",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 1,
+      "keptCount": 1,
+      "previousCount": 1,
+      "countDelta": 0,
+      "classCounts": {
+        "KNMP": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.709571,
+        -8.416999,
+        112.709571,
+        -8.416999
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "sr-pariwisata",
+      "title": "Titik Pariwisata Pesisir",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 14,
+      "keptCount": 14,
+      "previousCount": 14,
+      "countDelta": 0,
+      "classCounts": {
+        "Objek Pariwisata Pesisir": 14
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.56614,
+        -8.447192,
+        112.725938,
+        -8.405531
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "sr-pergaraman",
+      "title": "Titik Pergaraman",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 2,
+      "keptCount": 2,
+      "previousCount": 2,
+      "countDelta": 0,
+      "classCounts": {
+        "Titik Pergaraman": 2
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.575,
+        -8.436944,
+        112.641667,
+        -8.408582
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "sr-telekomunikasi",
+      "title": "Jaringan Telekomunikasi (BTS)",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 20,
+      "keptCount": 20,
+      "previousCount": 20,
+      "countDelta": 0,
+      "classCounts": {
+        "Jaringan Bergerak Seluler": 20
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.6774,
+        -8.43018,
+        112.76025,
+        -8.25883
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "sr-sda",
+      "title": "Jaringan Sumber Daya Air",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 58,
+      "keptCount": 58,
+      "previousCount": 58,
+      "countDelta": 0,
+      "classCounts": {
+        "Jaringan Irigasi Primer": 15,
+        "Jaringan Irigasi Sekunder": 9,
+        "Jaringan Irigasi Tersier": 34
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.60407,
+        -8.419646,
+        112.786633,
+        -8.232876
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "sr-listrik",
+      "title": "Jaringan Ketenagalistrikan (SUTR)",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 4456,
+      "keptCount": 4133,
+      "previousCount": 4133,
+      "countDelta": 0,
+      "classCounts": {
+        "SUTR": 4133
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.56488,
+        -8.447049,
+        112.784778,
+        -8.230596
+      ],
+      "filterNote": "Hanya ruas SUTR; ruas \"Belum Terklasifikasi\" tidak dipublikasikan (keputusan pemilik)."
+    },
+    {
+      "id": "sr-jalan",
+      "title": "Jaringan Jalan",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 4456,
+      "keptCount": 4456,
+      "previousCount": 4456,
+      "countDelta": 0,
+      "classCounts": {
+        "Lokal": 4133,
+        "Kolektor": 14,
+        "Belum Terklasifikasi": 67,
+        "Lingkungan": 230,
+        "Arteri": 12
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.556948,
+        -8.447089,
+        112.784778,
+        -8.230277
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "wilayah-perencanaan",
+      "title": "Wilayah Perencanaan (Desa)",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 23,
+      "keptCount": 23,
+      "previousCount": 23,
+      "countDelta": 0,
+      "classCounts": {
+        "Desa Wilayah Perencanaan": 23
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.553002,
+        -8.463947,
+        112.808515,
+        -8.225735
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "batas-kecamatan",
+      "title": "Batas Kecamatan",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 33,
+      "keptCount": 33,
+      "previousCount": 33,
+      "countDelta": 0,
+      "classCounts": {
+        "Batas Kecamatan": 33
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.287407,
+        -8.463947,
+        112.949966,
+        -7.761518
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "batas-kabupaten",
+      "title": "Batas Kabupaten Malang",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 541,
+      "keptCount": 1,
+      "previousCount": 1,
+      "countDelta": 0,
+      "classCounts": {
+        "Batas Kabupaten": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.287407,
+        -8.463947,
+        112.949966,
+        -7.761518
+      ],
+      "filterNote": "Hanya Kabupaten Malang (KDPKAB 35.07) dari SHP nasional (541 kabupaten/kota)."
+    },
+    {
+      "id": "batas-laut-12mil",
+      "title": "Batas Kawasan Laut 12 Mil",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 1,
+      "keptCount": 1,
+      "previousCount": 1,
+      "countDelta": 0,
+      "classCounts": {
+        "Batas Kawasan Laut": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.50585,
+        -8.664849,
+        112.846299,
+        -8.398088
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "garis-pantai",
+      "title": "Garis Pantai",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 212,
+      "keptCount": 117,
+      "previousCount": 117,
+      "countDelta": 0,
+      "classCounts": {
+        "Garis Pantai": 117
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.359901,
+        -8.463947,
+        112.949966,
+        -8.348407
+      ],
+      "filterNote": "Hanya 117 ruas \"Garis Pantai\"; 95 ruas \"Batas Kecamatan\" diabaikan (keputusan pemilik)."
+    },
+    {
+      "id": "pr-laut-migrasi",
+      "title": "Alur Migrasi Biota",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 2,
+      "keptCount": 2,
+      "previousCount": 2,
+      "countDelta": 0,
+      "classCounts": {
+        "Alur Migrasi Penyu": 1,
+        "Alur Migrasi Tuna": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.529726,
+        -8.536672,
+        112.832848,
+        -8.470613
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "pr-laut-pergaraman",
+      "title": "Zona Pergaraman",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": "confirmed",
+      "encoding": "utf-8",
+      "rawCount": 2,
+      "keptCount": 2,
+      "previousCount": 2,
+      "countDelta": 0,
+      "classCounts": {
+        "Zona Pergaraman": 2
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.572533,
+        -8.438928,
+        112.645095,
+        -8.40517
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "pr-laut-pariwisata",
+      "title": "Kawasan Pariwisata Pesisir dan Laut",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 1,
+      "keptCount": 1,
+      "previousCount": 1,
+      "countDelta": 0,
+      "classCounts": {
+        "Kawasan Pariwisata Pesisir dan Laut": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.545832,
+        -8.482005,
+        112.815451,
+        -8.38559
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "pr-laut-terumbu",
+      "title": "Kawasan Terumbu Karang",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 1,
+      "keptCount": 1,
+      "previousCount": 1,
+      "countDelta": 0,
+      "classCounts": {
+        "Kawasan Terumbu Karang": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.551222,
+        -8.466998,
+        112.811872,
+        -8.3836
+      ],
+      "filterNote": null
+    },
+    {
+      "id": "pr-laut-perlindungan",
+      "title": "Zona Perlindungan Alam & Mangrove",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 11,
+      "keptCount": 5,
+      "previousCount": 5,
+      "countDelta": 0,
+      "classCounts": {
+        "KKP3K": 4,
+        "Ekosistem Mangrove": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.548264,
+        -8.474832,
+        112.724256,
+        -8.403324
+      ],
+      "filterNote": "Hanya KKP3K & Ekosistem Mangrove; 5 fitur zona lain (Pelayaran, Pelagis, Budidaya Laut) tidak dipakai (keputusan pemilik)."
+    },
+    {
+      "id": "pr-laut-perikanan",
+      "title": "Zona Perikanan Tangkap & Alur Pelayaran",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:32749",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 3,
+      "keptCount": 2,
+      "previousCount": 2,
+      "countDelta": 0,
+      "classCounts": {
+        "Pelayaran": 1,
+        "Pelagis": 1
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.50585,
+        -8.664849,
+        112.846299,
+        -8.38559
+      ],
+      "filterNote": "Zona Pelagis dan Demersal (OBJECTID 10) digabung (dissolve) ke Zona Perikanan Tangkap Pelagis (ID 9) menjadi 1 objek tunggal (keputusan pemilik)."
+    },
+    {
+      "id": "pr-darat",
+      "title": "Pola Ruang Darat",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "crs": "EPSG:4326",
+      "crsSource": ".prj",
+      "encoding": "utf-8",
+      "rawCount": 5116,
+      "keptCount": 5116,
+      "previousCount": 5116,
+      "countDelta": 0,
+      "classCounts": {
+        "Badan Air": 279,
+        "Cagar Alam": 72,
+        "Kawasan Hortikultura": 356,
+        "Kawasan Hutan Lindung": 692,
+        "Kawasan Hutan Produksi Tetap": 211,
+        "Kawasan Perikanan Budi Daya": 49,
+        "Kawasan Perkebunan": 1204,
+        "Kawasan Perkebunan Rakyat": 29,
+        "Kawasan Permukiman Perdesaan": 1149,
+        "Kawasan Permukiman Perkotaan": 148,
+        "Kawasan Pertahanan dan Keamanan": 12,
+        "Kawasan Peruntukan Industri": 9,
+        "Kawasan Peruntukan Pertambangan Batuan": 3,
+        "Kawasan Tanaman Pangan": 903
+      },
+      "nullClassCount": 0,
+      "classDiff": {},
+      "extent": [
+        112.553002,
+        -8.463947,
+        112.808515,
+        -8.225735
+      ],
+      "filterNote": null
+    }
+  ]
+}

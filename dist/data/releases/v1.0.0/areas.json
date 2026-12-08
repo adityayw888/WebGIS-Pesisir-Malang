@@ -1,0 +1,901 @@
+{
+  "version": "v1.0.0",
+  "areas": [
+    {
+      "id": "kec:35.07.06",
+      "sourceId": "35.07.06",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Ampelgading",
+      "shortName": "Ampelgading",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.06",
+      "bbox": [
+        112.838124,
+        -8.383966,
+        112.949966,
+        -8.1078
+      ]
+    },
+    {
+      "id": "kec:35.07.03",
+      "sourceId": "35.07.03",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Bantur",
+      "shortName": "Bantur",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.03",
+      "bbox": [
+        112.481712,
+        -8.405829,
+        112.616195,
+        -8.199301
+      ]
+    },
+    {
+      "id": "kec:35.07.14",
+      "sourceId": "35.07.14",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Bululawang",
+      "shortName": "Bululawang",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.14",
+      "bbox": [
+        112.596205,
+        -8.1348,
+        112.696901,
+        -8.054378
+      ]
+    },
+    {
+      "id": "kec:35.07.05",
+      "sourceId": "35.07.05",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Dampit",
+      "shortName": "Dampit",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.05",
+      "bbox": [
+        112.695649,
+        -8.338335,
+        112.842499,
+        -8.153191
+      ]
+    },
+    {
+      "id": "kec:35.07.22",
+      "sourceId": "35.07.22",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Dau",
+      "shortName": "Dau",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.22",
+      "bbox": [
+        112.464253,
+        -7.981834,
+        112.603328,
+        -7.90932
+      ]
+    },
+    {
+      "id": "kec:35.07.01",
+      "sourceId": "35.07.01",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Donomulyo",
+      "shortName": "Donomulyo",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.01",
+      "bbox": [
+        112.359901,
+        -8.40062,
+        112.506959,
+        -8.234828
+      ]
+    },
+    {
+      "id": "kec:35.07.29",
+      "sourceId": "35.07.29",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Gedangan",
+      "shortName": "Gedangan",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.29",
+      "bbox": [
+        112.553002,
+        -8.441928,
+        112.671221,
+        -8.230652
+      ]
+    },
+    {
+      "id": "kec:35.07.10",
+      "sourceId": "35.07.10",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Gondanglegi",
+      "shortName": "Gondanglegi",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.10",
+      "bbox": [
+        112.57716,
+        -8.206239,
+        112.67598,
+        -8.109824
+      ]
+    },
+    {
+      "id": "kec:35.07.17",
+      "sourceId": "35.07.17",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Jabung",
+      "shortName": "Jabung",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.17",
+      "bbox": [
+        112.716345,
+        -8.000225,
+        112.874137,
+        -7.870034
+      ]
+    },
+    {
+      "id": "kec:35.07.11",
+      "sourceId": "35.07.11",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Kalipare",
+      "shortName": "Kalipare",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.11",
+      "bbox": [
+        112.366649,
+        -8.274687,
+        112.493924,
+        -8.156474
+      ]
+    },
+    {
+      "id": "kec:35.07.23",
+      "sourceId": "35.07.23",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Karangploso",
+      "shortName": "Karangploso",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.23",
+      "bbox": [
+        112.564348,
+        -7.925253,
+        112.633578,
+        -7.780719
+      ]
+    },
+    {
+      "id": "kec:35.07.28",
+      "sourceId": "35.07.28",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Kasembon",
+      "shortName": "Kasembon",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.28",
+      "bbox": [
+        112.287407,
+        -7.870571,
+        112.390911,
+        -7.761518
+      ]
+    },
+    {
+      "id": "kec:35.07.13",
+      "sourceId": "35.07.13",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Kepanjen",
+      "shortName": "Kepanjen",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.13",
+      "bbox": [
+        112.533964,
+        -8.186473,
+        112.615868,
+        -8.080766
+      ]
+    },
+    {
+      "id": "kec:35.07.31",
+      "sourceId": "35.07.31",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Kromengan",
+      "shortName": "Kromengan",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.31",
+      "bbox": [
+        112.453021,
+        -8.156805,
+        112.549658,
+        -8.066733
+      ]
+    },
+    {
+      "id": "kec:35.07.25",
+      "sourceId": "35.07.25",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Lawang",
+      "shortName": "Lawang",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.25",
+      "bbox": [
+        112.613691,
+        -7.897025,
+        112.762324,
+        -7.787243
+      ]
+    },
+    {
+      "id": "kec:35.07.20",
+      "sourceId": "35.07.20",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Ngajum",
+      "shortName": "Ngajum",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.20",
+      "bbox": [
+        112.476947,
+        -8.126432,
+        112.579276,
+        -7.973088
+      ]
+    },
+    {
+      "id": "kec:35.07.27",
+      "sourceId": "35.07.27",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Ngantang",
+      "shortName": "Ngantang",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.27",
+      "bbox": [
+        112.30658,
+        -7.957216,
+        112.452145,
+        -7.802959
+      ]
+    },
+    {
+      "id": "kec:35.07.02",
+      "sourceId": "35.07.02",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Pagak",
+      "shortName": "Pagak",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.02",
+      "bbox": [
+        112.465421,
+        -8.325701,
+        112.564912,
+        -8.180676
+      ]
+    },
+    {
+      "id": "kec:35.07.33",
+      "sourceId": "35.07.33",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Pagelaran",
+      "shortName": "Pagelaran",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.33",
+      "bbox": [
+        112.551251,
+        -8.240531,
+        112.650319,
+        -8.154312
+      ]
+    },
+    {
+      "id": "kec:35.07.18",
+      "sourceId": "35.07.18",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Pakis",
+      "shortName": "Pakis",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.18",
+      "bbox": [
+        112.657413,
+        -8.008108,
+        112.760212,
+        -7.915142
+      ]
+    },
+    {
+      "id": "kec:35.07.19",
+      "sourceId": "35.07.19",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Pakisaji",
+      "shortName": "Pakisaji",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.19",
+      "bbox": [
+        112.54991,
+        -8.097448,
+        112.631752,
+        -8.021243
+      ]
+    },
+    {
+      "id": "kec:35.07.07",
+      "sourceId": "35.07.07",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Poncokusumo",
+      "shortName": "Poncokusumo",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.07",
+      "bbox": [
+        112.702104,
+        -8.119339,
+        112.945656,
+        -7.945537
+      ]
+    },
+    {
+      "id": "kec:35.07.26",
+      "sourceId": "35.07.26",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Pujon",
+      "shortName": "Pujon",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.26",
+      "bbox": [
+        112.379648,
+        -7.947205,
+        112.499613,
+        -7.764219
+      ]
+    },
+    {
+      "id": "kec:35.07.24",
+      "sourceId": "35.07.24",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Singosari",
+      "shortName": "Singosari",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.24",
+      "bbox": [
+        112.582829,
+        -7.930168,
+        112.761035,
+        -7.764762
+      ]
+    },
+    {
+      "id": "kec:35.07.04",
+      "sourceId": "35.07.04",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Sumbermanjing Wetan",
+      "shortName": "Sumbermanjing Wetan",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.04",
+      "bbox": [
+        112.636992,
+        -8.463947,
+        112.808515,
+        -8.225735
+      ]
+    },
+    {
+      "id": "kec:35.07.12",
+      "sourceId": "35.07.12",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Sumberpucung",
+      "shortName": "Sumberpucung",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.12",
+      "bbox": [
+        112.433842,
+        -8.193778,
+        112.542889,
+        -8.136668
+      ]
+    },
+    {
+      "id": "kec:35.07.15",
+      "sourceId": "35.07.15",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Tajinan",
+      "shortName": "Tajinan",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.15",
+      "bbox": [
+        112.62834,
+        -8.093637,
+        112.725232,
+        -8.025095
+      ]
+    },
+    {
+      "id": "kec:35.07.30",
+      "sourceId": "35.07.30",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Tirtoyudo",
+      "shortName": "Tirtoyudo",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.30",
+      "bbox": [
+        112.784184,
+        -8.408876,
+        112.932226,
+        -8.129552
+      ]
+    },
+    {
+      "id": "kec:35.07.16",
+      "sourceId": "35.07.16",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Tumpang",
+      "shortName": "Tumpang",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.16",
+      "bbox": [
+        112.672077,
+        -8.038339,
+        112.845368,
+        -7.983932
+      ]
+    },
+    {
+      "id": "kec:35.07.09",
+      "sourceId": "35.07.09",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Turen",
+      "shortName": "Turen",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.09",
+      "bbox": [
+        112.63911,
+        -8.237812,
+        112.77469,
+        -8.11613
+      ]
+    },
+    {
+      "id": "kec:35.07.21",
+      "sourceId": "35.07.21",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Wagir",
+      "shortName": "Wagir",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.21",
+      "bbox": [
+        112.485708,
+        -8.050549,
+        112.618859,
+        -7.964235
+      ]
+    },
+    {
+      "id": "kec:35.07.08",
+      "sourceId": "35.07.08",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Wajak",
+      "shortName": "Wajak",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.08",
+      "bbox": [
+        112.688303,
+        -8.169455,
+        112.86608,
+        -8.060768
+      ]
+    },
+    {
+      "id": "kec:35.07.32",
+      "sourceId": "35.07.32",
+      "layerId": "batas-kecamatan",
+      "areaType": "kecamatan",
+      "name": "Kecamatan Wonosari",
+      "shortName": "Wonosari",
+      "parentName": "Kabupaten Malang",
+      "code": "35.07.32",
+      "bbox": [
+        112.453425,
+        -8.129422,
+        112.535926,
+        -7.973088
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2009",
+      "sourceId": "35.07.04.2009",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Argotirto",
+      "shortName": "Argotirto",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2009",
+      "bbox": [
+        112.669309,
+        -8.349018,
+        112.707689,
+        -8.264803
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2013",
+      "sourceId": "35.07.04.2013",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Druju",
+      "shortName": "Druju",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2013",
+      "bbox": [
+        112.640132,
+        -8.268329,
+        112.701375,
+        -8.225735
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2002",
+      "sourceId": "35.07.29.2002",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Gajahrejo",
+      "shortName": "Gajahrejo",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2002",
+      "bbox": [
+        112.592937,
+        -8.441928,
+        112.657132,
+        -8.323172
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2004",
+      "sourceId": "35.07.29.2004",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Gedangan",
+      "shortName": "Gedangan",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2004",
+      "bbox": [
+        112.600925,
+        -8.328327,
+        112.671221,
+        -8.27795
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2008",
+      "sourceId": "35.07.29.2008",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Girimulyo",
+      "shortName": "Girimulyo",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2008",
+      "bbox": [
+        112.607327,
+        -8.327298,
+        112.655661,
+        -8.30404
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2010",
+      "sourceId": "35.07.04.2010",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Harjokuncaran",
+      "shortName": "Harjokuncaran",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2010",
+      "bbox": [
+        112.681031,
+        -8.320455,
+        112.719368,
+        -8.254383
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2006",
+      "sourceId": "35.07.04.2006",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Kedungbanteng",
+      "shortName": "Kedungbanteng",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2006",
+      "bbox": [
+        112.690787,
+        -8.388211,
+        112.736328,
+        -8.342228
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2004",
+      "sourceId": "35.07.04.2004",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Klepu",
+      "shortName": "Klepu",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2004",
+      "bbox": [
+        112.699601,
+        -8.270532,
+        112.749092,
+        -8.226173
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2005",
+      "sourceId": "35.07.04.2005",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Ringinkembar",
+      "shortName": "Ringinkembar",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2005",
+      "bbox": [
+        112.702637,
+        -8.346984,
+        112.745268,
+        -8.267561
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2012",
+      "sourceId": "35.07.04.2012",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Ringinsari",
+      "shortName": "Ringinsari",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2012",
+      "bbox": [
+        112.65624,
+        -8.310104,
+        112.689829,
+        -8.267298
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2005",
+      "sourceId": "35.07.29.2005",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Segaran",
+      "shortName": "Segaran",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2005",
+      "bbox": [
+        112.62344,
+        -8.287491,
+        112.666124,
+        -8.237241
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2003",
+      "sourceId": "35.07.04.2003",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sekarbanyu",
+      "shortName": "Sekarbanyu",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2003",
+      "bbox": [
+        112.727876,
+        -8.287813,
+        112.769452,
+        -8.252642
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2015",
+      "sourceId": "35.07.04.2015",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sidoasri",
+      "shortName": "Sidoasri",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2015",
+      "bbox": [
+        112.753209,
+        -8.413827,
+        112.808515,
+        -8.334827
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2001",
+      "sourceId": "35.07.29.2001",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sidodadi",
+      "shortName": "Sidodadi",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2001",
+      "bbox": [
+        112.635809,
+        -8.428024,
+        112.668426,
+        -8.326713
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2003",
+      "sourceId": "35.07.29.2003",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sindurejo",
+      "shortName": "Sindurejo",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2003",
+      "bbox": [
+        112.566194,
+        -8.41828,
+        112.643073,
+        -8.319164
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2007",
+      "sourceId": "35.07.04.2007",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sitiarjo",
+      "shortName": "Sitiarjo",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2007",
+      "bbox": [
+        112.636992,
+        -8.452421,
+        112.704283,
+        -8.362283
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2008",
+      "sourceId": "35.07.04.2008",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sumberagung",
+      "shortName": "Sumberagung",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2008",
+      "bbox": [
+        112.661938,
+        -8.367038,
+        112.711151,
+        -8.305796
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2006",
+      "sourceId": "35.07.29.2006",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sumberejo",
+      "shortName": "Sumberejo",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2006",
+      "bbox": [
+        112.596312,
+        -8.302222,
+        112.633616,
+        -8.230652
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2011",
+      "sourceId": "35.07.04.2011",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Sumbermanjing Wetan",
+      "shortName": "Sumbermanjing Wetan",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2011",
+      "bbox": [
+        112.678612,
+        -8.270168,
+        112.716826,
+        -8.233563
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2001",
+      "sourceId": "35.07.04.2001",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Tambakasri",
+      "shortName": "Tambakasri",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2001",
+      "bbox": [
+        112.726501,
+        -8.435258,
+        112.779881,
+        -8.325392
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2014",
+      "sourceId": "35.07.04.2014",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Tambakrejo",
+      "shortName": "Tambakrejo",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2014",
+      "bbox": [
+        112.658748,
+        -8.463947,
+        112.739174,
+        -8.378119
+      ]
+    },
+    {
+      "id": "desa:35.07.04.2002",
+      "sourceId": "35.07.04.2002",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Tegalrejo",
+      "shortName": "Tegalrejo",
+      "parentName": "Kecamatan Sumbermanjing Wetan",
+      "code": "35.07.04.2002",
+      "bbox": [
+        112.728323,
+        -8.346346,
+        112.760579,
+        -8.276033
+      ]
+    },
+    {
+      "id": "desa:35.07.29.2007",
+      "sourceId": "35.07.29.2007",
+      "layerId": "wilayah-perencanaan",
+      "areaType": "desa",
+      "name": "Desa Tumpakrejo",
+      "shortName": "Tumpakrejo",
+      "parentName": "Kecamatan Gedangan",
+      "code": "35.07.29.2007",
+      "bbox": [
+        112.553002,
+        -8.406797,
+        112.616175,
+        -8.313655
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2987 @@
+{
+  "schemaVersion": 1,
+  "version": "v1.0.0",
+  "builtAt": "2026-12-08T19:49:37.779Z",
+  "publisher": "Tim Pengelola Data PWK ITS",
+  "site": {
+    "title": "Atlas Pesisir Malang",
+    "regionName": "Kecamatan Gedangan dan Sumbermanjing Wetan, Kabupaten Malang, Jawa Timur",
+    "regionShort": "Gedangan – Sumbermanjing Wetan, Kab. Malang",
+    "benefit": "Lihat untuk kegiatan apa ruang pesisir dan laut selatan Malang direncanakan, dan jaringan apa yang melayaninya.",
+    "compiler": "Kelompok 1 Kelas C · Studio Pesisir PWK ITS",
+    "report": "Laporan Akhir Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil di Kabupaten Malang, 2026",
+    "coverage": "23 desa wilayah perencanaan di Kecamatan Gedangan dan Sumbermanjing Wetan, beserta perairan hingga 12 mil laut",
+    "addressCoverage": "Kabupaten Malang",
+    "geocoderViewbox": [
+      112.25,
+      -7.75,
+      113.05,
+      -8.62
+    ]
+  },
+  "heroPreviewPath": "previews/wilayah-perencanaan.svg",
+  "heroPreviewDarkPath": "previews/wilayah-perencanaan-dark.svg",
+  "projectExtent": [
+    112.50585,
+    -8.664849,
+    112.846299,
+    -8.225735
+  ],
+  "baseLayers": [
+    "wilayah-perencanaan",
+    "batas-kecamatan",
+    "batas-kabupaten",
+    "batas-laut-12mil",
+    "garis-pantai"
+  ],
+  "defaultViewLayers": [
+    "wilayah-perencanaan",
+    "batas-kecamatan",
+    "batas-kabupaten",
+    "batas-laut-12mil",
+    "garis-pantai"
+  ],
+  "groups": [
+    {
+      "id": "struktur",
+      "title": "Struktur Ruang",
+      "description": "Pusat kegiatan dan jaringan yang melayani kawasan pesisir."
+    },
+    {
+      "id": "batas",
+      "title": "Batas Wilayah",
+      "description": "Batas administrasi, wilayah perencanaan, garis pantai dan batas laut 12 mil."
+    },
+    {
+      "id": "pola-laut",
+      "title": "Pola Ruang Laut",
+      "description": "Peruntukan ruang perairan pesisir (RZWP3K)."
+    },
+    {
+      "id": "pola-darat",
+      "title": "Pola Ruang Darat",
+      "description": "Peruntukan ruang daratan wilayah perencanaan."
+    }
+  ],
+  "themes": [
+    {
+      "id": "pola-ruang",
+      "group": "Peta utama",
+      "title": "Pola Ruang",
+      "question": "Untuk kegiatan apa ruang darat dan laut ini direncanakan?",
+      "description": "Pola Ruang Darat (14 kelas kawasan) dan Pola Ruang Laut: perikanan tangkap, alur pelayaran, KKP3K, mangrove, terumbu karang, pariwisata, pergaraman dan alur migrasi biota.",
+      "layers": [
+        "pr-darat",
+        "pr-laut-perikanan",
+        "pr-laut-perlindungan",
+        "pr-laut-terumbu",
+        "pr-laut-pariwisata",
+        "pr-laut-pergaraman",
+        "pr-laut-migrasi"
+      ],
+      "extent": [
+        112.50585,
+        -8.664849,
+        112.846299,
+        -8.225735
+      ],
+      "previewPath": "previews/pola-ruang.svg",
+      "previewDarkPath": "previews/pola-ruang-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Pola Ruang pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Pola Ruang Darat (14 kelas kawasan) dan Pola Ruang Laut: perikanan tangkap, alur pelayaran, KKP3K, mangrove, terumbu karang, pariwisata, pergaraman dan alur migrasi biota."
+    },
+    {
+      "id": "struktur-ruang",
+      "group": "Peta utama",
+      "title": "Struktur Ruang",
+      "question": "Jaringan dan pusat kegiatan apa yang melayani kawasan pesisir ini?",
+      "description": "Industri & pelabuhan perikanan, KNMP, titik pariwisata dan pergaraman, serta jaringan jalan, listrik SUTR, sumber daya air dan menara telekomunikasi.",
+      "layers": [
+        "sr-industri-perikanan",
+        "sr-knmp",
+        "sr-pariwisata",
+        "sr-pergaraman",
+        "sr-telekomunikasi",
+        "sr-sda",
+        "sr-listrik",
+        "sr-jalan"
+      ],
+      "extent": [
+        112.556948,
+        -8.447192,
+        112.786633,
+        -8.230277
+      ],
+      "previewPath": "previews/struktur-ruang.svg",
+      "previewDarkPath": "previews/struktur-ruang-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Struktur Ruang pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Industri & pelabuhan perikanan, KNMP, titik pariwisata dan pergaraman, serta jaringan jalan, listrik SUTR, sumber daya air dan menara telekomunikasi."
+    },
+    {
+      "id": "zona-pariwisata",
+      "group": "Pendukung Pola Ruang",
+      "title": "Zona Pariwisata",
+      "question": "Di mana ruang wisata pesisir dan bawah laut berada?",
+      "description": "Kawasan Pariwisata Pesisir dan Laut, Kawasan Terumbu Karang dan Zona Pergaraman.",
+      "layers": [
+        "pr-laut-pariwisata",
+        "pr-laut-terumbu",
+        "pr-laut-pergaraman"
+      ],
+      "extent": [
+        112.545832,
+        -8.482005,
+        112.815451,
+        -8.3836
+      ],
+      "previewPath": "previews/zona-pariwisata.svg",
+      "previewDarkPath": "previews/zona-pariwisata-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Zona Pariwisata pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Kawasan Pariwisata Pesisir dan Laut, Kawasan Terumbu Karang dan Zona Pergaraman."
+    },
+    {
+      "id": "zona-perikanan-tangkap",
+      "group": "Pendukung Pola Ruang",
+      "title": "Zona Perikanan Tangkap",
+      "question": "Di mana zona penangkapan ikan pelagis serta alur pelayaran?",
+      "description": "Zona Perikanan Tangkap (Pelagis) serta Alur Pelayaran di perairan selatan Malang.",
+      "layers": [
+        "pr-laut-perikanan"
+      ],
+      "extent": [
+        112.50585,
+        -8.664849,
+        112.846299,
+        -8.38559
+      ],
+      "previewPath": "previews/zona-perikanan-tangkap.svg",
+      "previewDarkPath": "previews/zona-perikanan-tangkap-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Zona Perikanan Tangkap pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Zona Perikanan Tangkap (Pelagis) serta Alur Pelayaran di perairan selatan Malang."
+    },
+    {
+      "id": "zona-pelestarian-alam",
+      "group": "Pendukung Pola Ruang",
+      "title": "Zona Pelestarian Alam",
+      "question": "Ruang habitat mana yang perlu dilindungi?",
+      "description": "Zona Perlindungan Alam (KKP3K & Ekosistem Mangrove), Kawasan Terumbu Karang, serta Alur Migrasi Penyu dan Tuna.",
+      "layers": [
+        "pr-laut-perlindungan",
+        "pr-laut-terumbu",
+        "pr-laut-migrasi"
+      ],
+      "extent": [
+        112.529726,
+        -8.536672,
+        112.832848,
+        -8.3836
+      ],
+      "previewPath": "previews/zona-pelestarian-alam.svg",
+      "previewDarkPath": "previews/zona-pelestarian-alam-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Zona Pelestarian Alam pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Zona Perlindungan Alam (KKP3K & Ekosistem Mangrove), Kawasan Terumbu Karang, serta Alur Migrasi Penyu dan Tuna."
+    },
+    {
+      "id": "jaringan-transportasi",
+      "group": "Pendukung Struktur Ruang",
+      "title": "Jaringan Transportasi",
+      "question": "Bagaimana jalan menghubungkan pelabuhan, TPI dan kampung nelayan?",
+      "description": "Jaringan jalan akses pesisir (arteri, kolektor, lokal, lingkungan) serta simpul PPP Pondokdadap, TPI Sendang Biru dan KNMP.",
+      "layers": [
+        "sr-jalan",
+        "sr-knmp",
+        "sr-industri-perikanan"
+      ],
+      "extent": [
+        112.556948,
+        -8.447089,
+        112.784778,
+        -8.230277
+      ],
+      "previewPath": "previews/jaringan-transportasi.svg",
+      "previewDarkPath": "previews/jaringan-transportasi-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Jaringan Transportasi pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Jaringan jalan akses pesisir (arteri, kolektor, lokal, lingkungan) serta simpul PPP Pondokdadap, TPI Sendang Biru dan KNMP."
+    },
+    {
+      "id": "jaringan-ketenagalistrikan",
+      "group": "Pendukung Struktur Ruang",
+      "title": "Jaringan Ketenagalistrikan",
+      "question": "Ke mana jaringan listrik tegangan rendah menjangkau?",
+      "description": "Jaringan distribusi Saluran Udara Tegangan Rendah (SUTR) di Gedangan dan Sumbermanjing Wetan.",
+      "layers": [
+        "sr-listrik"
+      ],
+      "extent": [
+        112.56488,
+        -8.447049,
+        112.784778,
+        -8.230596
+      ],
+      "previewPath": "previews/jaringan-ketenagalistrikan.svg",
+      "previewDarkPath": "previews/jaringan-ketenagalistrikan-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Jaringan Ketenagalistrikan pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan Jaringan distribusi Saluran Udara Tegangan Rendah (SUTR) di Gedangan dan Sumbermanjing Wetan."
+    },
+    {
+      "id": "jaringan-telekomunikasi",
+      "group": "Pendukung Struktur Ruang",
+      "title": "Jaringan Telekomunikasi",
+      "question": "Di mana menara telekomunikasi seluler berada dan siapa operatornya?",
+      "description": "20 menara jaringan bergerak seluler (Telkomsel, XL, Indosat, Telkom, Protelindo).",
+      "layers": [
+        "sr-telekomunikasi"
+      ],
+      "extent": [
+        112.6774,
+        -8.43018,
+        112.76025,
+        -8.25883
+      ],
+      "previewPath": "previews/jaringan-telekomunikasi.svg",
+      "previewDarkPath": "previews/jaringan-telekomunikasi-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Jaringan Telekomunikasi pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan 20 menara jaringan bergerak seluler (Telkomsel, XL, Indosat, Telkom, Protelindo)."
+    },
+    {
+      "id": "jaringan-sumber-daya-air",
+      "group": "Pendukung Struktur Ruang",
+      "title": "Jaringan Sumber Daya Air",
+      "question": "Daerah irigasi mana yang dilayani jaringan primer, sekunder dan tersier?",
+      "description": "58 ruas jaringan irigasi primer, sekunder dan tersier (Dinas PU SDA Kabupaten Malang).",
+      "layers": [
+        "sr-sda"
+      ],
+      "extent": [
+        112.60407,
+        -8.419646,
+        112.786633,
+        -8.232876
+      ],
+      "previewPath": "previews/jaringan-sumber-daya-air.svg",
+      "previewDarkPath": "previews/jaringan-sumber-daya-air-dark.svg",
+      "previewAlt": "Cuplikan peta tematik Jaringan Sumber Daya Air pada wilayah Gedangan – Sumbermanjing Wetan, Kab. Malang, menampilkan 58 ruas jaringan irigasi primer, sekunder dan tersier (Dinas PU SDA Kabupaten Malang)."
+    }
+  ],
+  "layers": [
+    {
+      "id": "sr-industri-perikanan",
+      "title": "Industri & Pelabuhan Perikanan",
+      "group": "struktur",
+      "geometry": "point",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "FID",
+      "idNote": null,
+      "classField": "jenis",
+      "nameField": "nama",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "nama",
+          "label": "Nama"
+        },
+        {
+          "field": "jenis",
+          "label": "Jenis fasilitas"
+        }
+      ],
+      "searchFields": [
+        "nama",
+        "jenis"
+      ],
+      "filterFields": [
+        {
+          "field": "jenis",
+          "label": "Jenis fasilitas"
+        }
+      ],
+      "filterOptions": {
+        "jenis": {
+          "values": [
+            {
+              "value": "Pembekuan Ikan",
+              "count": 1
+            },
+            {
+              "value": "Pengalengan Ikan",
+              "count": 1
+            },
+            {
+              "value": "PPI",
+              "count": 1
+            },
+            {
+              "value": "PPP",
+              "count": 1
+            },
+            {
+              "value": "Pusat Pengolahan Hasil Perikanan",
+              "count": 4
+            },
+            {
+              "value": "Sarana Produksi Perikanan",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "PPP",
+          "label": "Pelabuhan Perikanan Pantai (PPP)",
+          "symbol": {
+            "icon": {
+              "image": "point-pelabuhan.svg",
+              "size": 28
+            }
+          }
+        },
+        {
+          "value": "PPI",
+          "label": "Pangkalan Pendaratan Ikan (PPI / TPI)",
+          "symbol": {
+            "icon": {
+              "image": "point-tpi.svg",
+              "size": 26
+            }
+          }
+        },
+        {
+          "value": "Pusat Pengolahan Hasil Perikanan",
+          "label": "Pusat Pengolahan Hasil Perikanan",
+          "symbol": {
+            "icon": {
+              "image": "point-pengolahan-desa.svg",
+              "size": 25
+            }
+          }
+        },
+        {
+          "value": "Pembekuan Ikan",
+          "label": "Industri Pembekuan Ikan",
+          "symbol": {
+            "icon": {
+              "image": "point-pembekuan.svg",
+              "size": 25
+            }
+          }
+        },
+        {
+          "value": "Pengalengan Ikan",
+          "label": "Industri Pengalengan Ikan",
+          "symbol": {
+            "icon": {
+              "image": "point-pengalengan.svg",
+              "size": 25
+            }
+          }
+        },
+        {
+          "value": "Sarana Produksi Perikanan",
+          "label": "Sarana Produksi Perikanan",
+          "symbol": {
+            "icon": {
+              "image": "point-sarana-produksi.svg",
+              "size": 25
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Pengalengan Ikan": 1,
+        "Pembekuan Ikan": 1,
+        "Pusat Pengolahan Hasil Perikanan": 4,
+        "PPP": 1,
+        "PPI": 1,
+        "Sarana Produksi Perikanan": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 9,
+      "extent": [
+        112.631863,
+        -8.43477,
+        112.782643,
+        -8.373002
+      ],
+      "displayPath": "display/sr-industri-perikanan.geojson",
+      "analysisPath": "analysis/sr-industri-perikanan.geojson",
+      "displayBytes": 2508,
+      "analysisBytes": 2526,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Industri_Perikanan.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-knmp",
+      "title": "Kampung Nelayan Merah Putih (KNMP)",
+      "group": "struktur",
+      "geometry": "point",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "id",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "Nama",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "Nama",
+          "label": "Nama"
+        }
+      ],
+      "searchFields": [
+        "Nama"
+      ],
+      "filterFields": [
+        {
+          "field": "Nama",
+          "label": "Nama"
+        }
+      ],
+      "filterOptions": {
+        "Nama": {
+          "values": [
+            {
+              "value": "KNMP Sumbermanjing Wetan",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "KNMP",
+          "label": "KNMP (Kampung Nelayan Merah Putih)",
+          "symbol": {
+            "icon": {
+              "image": "point-knmp.svg",
+              "size": 27
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "KNMP": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 1,
+      "extent": [
+        112.709571,
+        -8.416999,
+        112.709571,
+        -8.416999
+      ],
+      "displayPath": "display/sr-knmp.geojson",
+      "analysisPath": "analysis/sr-knmp.geojson",
+      "displayBytes": 228,
+      "analysisBytes": 232,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/KNMP.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-pariwisata",
+      "title": "Titik Pariwisata Pesisir",
+      "group": "struktur",
+      "geometry": "point",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "FID",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "Name",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "Name",
+          "label": "Nama objek wisata"
+        }
+      ],
+      "searchFields": [
+        "Name"
+      ],
+      "filterFields": [
+        {
+          "field": "Name",
+          "label": "Nama objek wisata"
+        }
+      ],
+      "filterOptions": {
+        "Name": {
+          "values": [
+            {
+              "value": "Pantai Bajulmati",
+              "count": 1
+            },
+            {
+              "value": "Pantai Batu Bengkung",
+              "count": 1
+            },
+            {
+              "value": "Pantai Gatra",
+              "count": 1
+            },
+            {
+              "value": "Pantai Goa Cina",
+              "count": 1
+            },
+            {
+              "value": "Pantai Ngudel",
+              "count": 1
+            },
+            {
+              "value": "Pantai Parang Dowo",
+              "count": 1
+            },
+            {
+              "value": "Pantai Sendangbiru",
+              "count": 1
+            },
+            {
+              "value": "Pantai Sendiki",
+              "count": 1
+            },
+            {
+              "value": "Pantai Tamban",
+              "count": 1
+            },
+            {
+              "value": "Pantai Tanjung Penyu",
+              "count": 1
+            },
+            {
+              "value": "Pantai Teluk Asmara",
+              "count": 1
+            },
+            {
+              "value": "Pantai Ungapan",
+              "count": 1
+            },
+            {
+              "value": "Pantai Watu Leter",
+              "count": 1
+            },
+            {
+              "value": "Pantai Wonogoro",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Objek Pariwisata Pesisir",
+          "label": "Objek Pariwisata Pantai",
+          "symbol": {
+            "icon": {
+              "image": "point-pariwisata.svg",
+              "size": 24
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Objek Pariwisata Pesisir": 14
+      },
+      "nullClassCount": 0,
+      "featureCount": 14,
+      "extent": [
+        112.56614,
+        -8.447192,
+        112.725938,
+        -8.405531
+      ],
+      "displayPath": "display/sr-pariwisata.geojson",
+      "analysisPath": "analysis/sr-pariwisata.geojson",
+      "displayBytes": 3340,
+      "analysisBytes": 3365,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Pariwisata.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-pergaraman",
+      "title": "Titik Pergaraman",
+      "group": "struktur",
+      "geometry": "point",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "FID",
+      "idNote": "Kolom OID_ bernilai 0 pada kedua fitur (tidak unik); dipakai urutan rekaman (FID).",
+      "classField": "KATEGORI",
+      "nameField": "Name",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "Name",
+          "label": "Lokasi"
+        }
+      ],
+      "searchFields": [
+        "Name"
+      ],
+      "filterFields": [
+        {
+          "field": "Name",
+          "label": "Lokasi"
+        }
+      ],
+      "filterOptions": {
+        "Name": {
+          "values": [
+            {
+              "value": "Pantai Bajulmati",
+              "count": 1
+            },
+            {
+              "value": "Pantai Ngantep",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Titik Pergaraman",
+          "label": "Lokasi Pergaraman Pesisir",
+          "symbol": {
+            "icon": {
+              "image": "point-pergaraman.svg",
+              "size": 25
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Titik Pergaraman": 2
+      },
+      "nullClassCount": 0,
+      "featureCount": 2,
+      "extent": [
+        112.575,
+        -8.436944,
+        112.641667,
+        -8.408582
+      ],
+      "displayPath": "display/sr-pergaraman.geojson",
+      "analysisPath": "analysis/sr-pergaraman.geojson",
+      "displayBytes": 491,
+      "analysisBytes": 494,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Pergaraman.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-telekomunikasi",
+      "title": "Jaringan Telekomunikasi (BTS)",
+      "group": "struktur",
+      "geometry": "point",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "NAMOBJ",
+      "nameField": "REMARK",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Jenis jaringan"
+        },
+        {
+          "field": "REMARK",
+          "label": "Operator / penyedia"
+        }
+      ],
+      "searchFields": [
+        "REMARK",
+        "NAMOBJ"
+      ],
+      "filterFields": [
+        {
+          "field": "REMARK",
+          "label": "Operator / penyedia"
+        }
+      ],
+      "filterOptions": {
+        "REMARK": {
+          "values": [
+            {
+              "value": "PT. Excelcomindo Pratama",
+              "count": 6
+            },
+            {
+              "value": "PT. Indosat, Tbk",
+              "count": 4
+            },
+            {
+              "value": "PT. Protelindo",
+              "count": 1
+            },
+            {
+              "value": "PT. Telkom",
+              "count": 3
+            },
+            {
+              "value": "PT. Telkomsel, Tbk",
+              "count": 6
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": "SBDATA",
+      "classes": [
+        {
+          "value": "Jaringan Bergerak Seluler",
+          "label": "Menara Jaringan Bergerak Seluler (BTS)",
+          "symbol": {
+            "icon": {
+              "image": "point-menara-bts.svg",
+              "size": 23
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Jaringan Bergerak Seluler": 20
+      },
+      "nullClassCount": 0,
+      "featureCount": 20,
+      "extent": [
+        112.6774,
+        -8.43018,
+        112.76025,
+        -8.25883
+      ],
+      "displayPath": "display/sr-telekomunikasi.geojson",
+      "analysisPath": "analysis/sr-telekomunikasi.geojson",
+      "displayBytes": 5359,
+      "analysisBytes": 5359,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Jaringan_Telekomunikasi.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-sda",
+      "title": "Jaringan Sumber Daya Air",
+      "group": "struktur",
+      "geometry": "line",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "NAMOBJ",
+      "nameField": "REMARK",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Jenis jaringan irigasi"
+        },
+        {
+          "field": "REMARK",
+          "label": "Daerah irigasi (DI)"
+        }
+      ],
+      "searchFields": [
+        "REMARK",
+        "NAMOBJ"
+      ],
+      "filterFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Jenis jaringan irigasi"
+        },
+        {
+          "field": "REMARK",
+          "label": "Daerah irigasi (DI)"
+        }
+      ],
+      "filterOptions": {
+        "NAMOBJ": {
+          "values": [
+            {
+              "value": "Jaringan Irigasi Primer",
+              "count": 15
+            },
+            {
+              "value": "Jaringan Irigasi Sekunder",
+              "count": 9
+            },
+            {
+              "value": "Jaringan Irigasi Tersier",
+              "count": 34
+            }
+          ],
+          "nullCount": 0
+        },
+        "REMARK": {
+          "values": [
+            {
+              "value": "DI Bambang",
+              "count": 7
+            },
+            {
+              "value": "DI Gajahrejo/Ngelo",
+              "count": 1
+            },
+            {
+              "value": "DI Jokromo",
+              "count": 14
+            },
+            {
+              "value": "DI Kedungbanteng",
+              "count": 13
+            },
+            {
+              "value": "DI Kemudinan",
+              "count": 7
+            },
+            {
+              "value": "DI Lingger",
+              "count": 1
+            },
+            {
+              "value": "DI Pagutan",
+              "count": 1
+            },
+            {
+              "value": "DI Sumber Agung",
+              "count": 1
+            },
+            {
+              "value": "DI Sumber Gedangan",
+              "count": 1
+            },
+            {
+              "value": "DI Sumber Klepu",
+              "count": 1
+            },
+            {
+              "value": "DI Sumber Kutuk",
+              "count": 3
+            },
+            {
+              "value": "DI Sumber Umbulan",
+              "count": 2
+            },
+            {
+              "value": "DI Sumberejo",
+              "count": 1
+            },
+            {
+              "value": "DI Sumberpucung",
+              "count": 3
+            },
+            {
+              "value": "DI Tempuran",
+              "count": 2
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": "SBDATA",
+      "classes": [
+        {
+          "value": "Jaringan Irigasi Primer",
+          "label": "Jaringan Irigasi Primer",
+          "symbol": {
+            "stroke": {
+              "color": "#0369A1",
+              "width": 2.8
+            }
+          }
+        },
+        {
+          "value": "Jaringan Irigasi Sekunder",
+          "label": "Jaringan Irigasi Sekunder",
+          "symbol": {
+            "stroke": {
+              "color": "#0EA5E9",
+              "width": 2.1,
+              "dash": [
+                7,
+                3
+              ]
+            }
+          }
+        },
+        {
+          "value": "Jaringan Irigasi Tersier",
+          "label": "Jaringan Irigasi Tersier",
+          "symbol": {
+            "stroke": {
+              "color": "#38BDF8",
+              "width": 1.6,
+              "dash": [
+                3,
+                3
+              ]
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Jaringan Irigasi Primer": 15,
+        "Jaringan Irigasi Sekunder": 9,
+        "Jaringan Irigasi Tersier": 34
+      },
+      "nullClassCount": 0,
+      "featureCount": 58,
+      "extent": [
+        112.60407,
+        -8.419646,
+        112.786633,
+        -8.232876
+      ],
+      "displayPath": "display/sr-sda.geojson",
+      "analysisPath": "analysis/sr-sda.geojson",
+      "displayBytes": 25968,
+      "analysisBytes": 63903,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Jaringan_Sumber_Daya_Air.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-listrik",
+      "title": "Jaringan Ketenagalistrikan (SUTR)",
+      "group": "struktur",
+      "geometry": "line",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": 10,
+      "maxzoom": null,
+      "idField": "full_id",
+      "idNote": null,
+      "classField": "Listrik",
+      "nameField": null,
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "Listrik",
+          "label": "Jenis jaringan"
+        },
+        {
+          "field": "full_id",
+          "label": "ID ruas sumber"
+        }
+      ],
+      "searchFields": [],
+      "filterFields": [
+        {
+          "field": "Listrik",
+          "label": "Jenis jaringan"
+        }
+      ],
+      "filterOptions": {
+        "Listrik": {
+          "values": [
+            {
+              "value": "SUTR",
+              "count": 4133
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "SUTR",
+          "label": "Saluran Udara Tegangan Rendah (SUTR)",
+          "symbol": {
+            "stroke": {
+              "color": "#CA8A04",
+              "width": 1.5,
+              "dash": [
+                5,
+                4
+              ]
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "SUTR": 4133
+      },
+      "nullClassCount": 0,
+      "featureCount": 4133,
+      "extent": [
+        112.56488,
+        -8.447049,
+        112.784778,
+        -8.230596
+      ],
+      "displayPath": "display/sr-listrik.geojson",
+      "analysisPath": "analysis/sr-listrik.geojson",
+      "displayBytes": 1143893,
+      "analysisBytes": 2148883,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Jaringan_Ketenagalistrikan.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": "Hanya ruas SUTR; ruas \"Belum Terklasifikasi\" tidak dipublikasikan (keputusan pemilik)."
+      },
+      "capabilities": {
+        "searchable": false,
+        "searchReason": "Ruas tidak memiliki nama; gunakan filter area untuk menghitung.",
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "sr-jalan",
+      "title": "Jaringan Jalan",
+      "group": "struktur",
+      "geometry": "line",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "full_id",
+      "idNote": null,
+      "classField": "Kelas",
+      "nameField": null,
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "Kelas",
+          "label": "Kelas jalan"
+        },
+        {
+          "field": "full_id",
+          "label": "ID ruas sumber"
+        }
+      ],
+      "searchFields": [],
+      "filterFields": [
+        {
+          "field": "Kelas",
+          "label": "Kelas jalan"
+        }
+      ],
+      "filterOptions": {
+        "Kelas": {
+          "values": [
+            {
+              "value": "Arteri",
+              "count": 12
+            },
+            {
+              "value": "Belum Terklasifikasi",
+              "count": 67
+            },
+            {
+              "value": "Kolektor",
+              "count": 14
+            },
+            {
+              "value": "Lingkungan",
+              "count": 230
+            },
+            {
+              "value": "Lokal",
+              "count": 4133
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Arteri",
+          "label": "Jalan Arteri",
+          "symbol": {
+            "stroke": {
+              "color": "#DC2626",
+              "width": 3.4
+            }
+          }
+        },
+        {
+          "value": "Kolektor",
+          "label": "Jalan Kolektor",
+          "symbol": {
+            "stroke": {
+              "color": "#EA580C",
+              "width": 2.6
+            }
+          }
+        },
+        {
+          "value": "Lokal",
+          "label": "Jalan Lokal",
+          "symbol": {
+            "stroke": {
+              "color": "#F59E0B",
+              "width": 1.4
+            }
+          }
+        },
+        {
+          "value": "Lingkungan",
+          "label": "Jalan Lingkungan",
+          "symbol": {
+            "stroke": {
+              "color": "#64748B",
+              "width": 1
+            }
+          }
+        },
+        {
+          "value": "Belum Terklasifikasi",
+          "label": "Jalan Lain / Belum Terklasifikasi",
+          "symbol": {
+            "stroke": {
+              "color": "#94A3B8",
+              "width": 0.9,
+              "dash": [
+                4,
+                3
+              ]
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Lokal": 4133,
+        "Kolektor": 14,
+        "Belum Terklasifikasi": 67,
+        "Lingkungan": 230,
+        "Arteri": 12
+      },
+      "nullClassCount": 0,
+      "featureCount": 4456,
+      "extent": [
+        112.556948,
+        -8.447089,
+        112.784778,
+        -8.230277
+      ],
+      "displayPath": "display/sr-jalan.geojson",
+      "analysisPath": "analysis/sr-jalan.geojson",
+      "displayBytes": 1230713,
+      "analysisBytes": 2339271,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Strukturs/Jaringan_Jalan.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": false,
+        "searchReason": "Ruas jalan tidak memiliki nama pada data; gunakan pencarian alamat untuk nama jalan.",
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "wilayah-perencanaan",
+      "title": "Wilayah Perencanaan (Desa)",
+      "group": "batas",
+      "geometry": "polygon",
+      "role": "area",
+      "areaType": "desa",
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "KDEPUM",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "NAMOBJ",
+      "nameTemplate": null,
+      "label": {
+        "field": "NAMOBJ",
+        "minzoom": 11
+      },
+      "displayFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Desa"
+        },
+        {
+          "field": "WADMKC",
+          "label": "Kecamatan"
+        },
+        {
+          "field": "KDEPUM",
+          "label": "Kode desa (Kemendagri)"
+        },
+        {
+          "field": "LUAS_HA",
+          "label": "Luas",
+          "unit": "ha"
+        }
+      ],
+      "searchFields": [
+        "NAMOBJ",
+        "KDEPUM"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Desa Wilayah Perencanaan",
+          "label": "Batas desa wilayah perencanaan",
+          "symbol": {
+            "stroke": {
+              "color": "#4B5563",
+              "width": 1.1,
+              "dash": [
+                1.5,
+                2.5
+              ]
+            },
+            "labelColor": "#374151"
+          }
+        }
+      ],
+      "classCounts": {
+        "Desa Wilayah Perencanaan": 23
+      },
+      "nullClassCount": 0,
+      "featureCount": 23,
+      "extent": [
+        112.553002,
+        -8.463947,
+        112.808515,
+        -8.225735
+      ],
+      "displayPath": "display/wilayah-perencanaan.geojson",
+      "analysisPath": "analysis/wilayah-perencanaan.geojson",
+      "displayBytes": 231399,
+      "analysisBytes": 725272,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "WilayahPerencanaan.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": false,
+        "summarizeReason": "Layer batas administrasi digunakan sebagai area pemilih, bukan objek ringkasan.",
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "batas-kecamatan",
+      "title": "Batas Kecamatan",
+      "group": "batas",
+      "geometry": "polygon",
+      "role": "area",
+      "areaType": "kecamatan",
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "KDCPUM",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "WADMKC",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "WADMKC",
+          "label": "Kecamatan"
+        },
+        {
+          "field": "WADMKK",
+          "label": "Kabupaten"
+        },
+        {
+          "field": "KDCPUM",
+          "label": "Kode kecamatan (Kemendagri)"
+        },
+        {
+          "field": "METADATA",
+          "label": "Kode metadata sumber"
+        }
+      ],
+      "searchFields": [
+        "WADMKC",
+        "KDCPUM"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Batas Kecamatan",
+          "label": "Batas kecamatan",
+          "symbol": {
+            "stroke": {
+              "color": "#6B7280",
+              "width": 1.6,
+              "dash": [
+                6,
+                4
+              ]
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Batas Kecamatan": 33
+      },
+      "nullClassCount": 0,
+      "featureCount": 33,
+      "extent": [
+        112.287407,
+        -8.463947,
+        112.949966,
+        -7.761518
+      ],
+      "displayPath": "display/batas-kecamatan.geojson",
+      "analysisPath": "analysis/batas-kecamatan.geojson",
+      "displayBytes": 649878,
+      "analysisBytes": 2312391,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "BatasAdministrasiKecamatan.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": false,
+        "summarizeReason": "Layer batas administrasi digunakan sebagai area pemilih, bukan objek ringkasan.",
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "batas-kabupaten",
+      "title": "Batas Kabupaten Malang",
+      "group": "batas",
+      "geometry": "polygon",
+      "role": "context",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "KDPKAB",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "WADMKK",
+      "nameTemplate": "Kabupaten {WADMKK}",
+      "label": null,
+      "displayFields": [
+        {
+          "field": "WADMKK",
+          "label": "Kabupaten"
+        },
+        {
+          "field": "WADMPR",
+          "label": "Provinsi"
+        },
+        {
+          "field": "KDPKAB",
+          "label": "Kode kabupaten (Kemendagri)"
+        },
+        {
+          "field": "METADATA",
+          "label": "Kode metadata sumber"
+        }
+      ],
+      "searchFields": [
+        "WADMKK",
+        "KDPKAB"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Batas Kabupaten",
+          "label": "Batas kabupaten",
+          "symbol": {
+            "stroke": {
+              "color": "#374151",
+              "width": 2.6,
+              "dash": [
+                10,
+                3,
+                2,
+                3
+              ]
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Batas Kabupaten": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 1,
+      "extent": [
+        112.287407,
+        -8.463947,
+        112.949966,
+        -7.761518
+      ],
+      "displayPath": "display/batas-kabupaten.geojson",
+      "analysisPath": "analysis/batas-kabupaten.geojson",
+      "displayBytes": 119835,
+      "analysisBytes": 813872,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "BatasAdministrasiKabupaten.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": "Hanya Kabupaten Malang (KDPKAB 35.07) dari SHP nasional (541 kabupaten/kota)."
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": false,
+        "summarizeReason": "Layer batas administrasi digunakan sebagai area pemilih, bukan objek ringkasan.",
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "batas-laut-12mil",
+      "title": "Batas Kawasan Laut 12 Mil",
+      "group": "batas",
+      "geometry": "line",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "FID",
+      "idNote": null,
+      "classField": "BTS",
+      "nameField": "BTS",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "BTS",
+          "label": "Keterangan"
+        }
+      ],
+      "searchFields": [
+        "BTS"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Batas Kawasan Laut",
+          "label": "Batas kawasan laut 12 mil",
+          "symbol": {
+            "stroke": {
+              "color": "#1E3A8A",
+              "width": 2,
+              "dash": [
+                8,
+                5
+              ]
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Batas Kawasan Laut": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 1,
+      "extent": [
+        112.50585,
+        -8.664849,
+        112.846299,
+        -8.398088
+      ],
+      "displayPath": "display/batas-laut-12mil.geojson",
+      "analysisPath": "analysis/batas-laut-12mil.geojson",
+      "displayBytes": 4725,
+      "analysisBytes": 5149,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "BatasKawasanLaut12Mil.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "garis-pantai",
+      "title": "Garis Pantai",
+      "group": "batas",
+      "geometry": "line",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "FID",
+      "idNote": null,
+      "classField": "BTS",
+      "nameField": "BTS",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "BTS",
+          "label": "Keterangan"
+        }
+      ],
+      "searchFields": [],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Garis Pantai",
+          "label": "Garis pantai",
+          "symbol": {
+            "stroke": {
+              "color": "#0F3B57",
+              "width": 1.2
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Garis Pantai": 117
+      },
+      "nullClassCount": 0,
+      "featureCount": 117,
+      "extent": [
+        112.359901,
+        -8.463947,
+        112.949966,
+        -8.348407
+      ],
+      "displayPath": "display/garis-pantai.geojson",
+      "analysisPath": "analysis/garis-pantai.geojson",
+      "displayBytes": 165116,
+      "analysisBytes": 586104,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "GarisPantai.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": "Hanya 117 ruas \"Garis Pantai\"; 95 ruas \"Batas Kecamatan\" diabaikan (keputusan pemilik)."
+      },
+      "capabilities": {
+        "searchable": false,
+        "searchReason": "Ruas garis pantai tidak memiliki nama.",
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-laut-migrasi",
+      "title": "Alur Migrasi Biota",
+      "group": "pola-laut",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID_1",
+      "idNote": null,
+      "classField": "NAMOBJ",
+      "nameField": "NAMOBJ",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Alur migrasi"
+        },
+        {
+          "field": "REMARK",
+          "label": "Keterangan"
+        }
+      ],
+      "searchFields": [
+        "NAMOBJ"
+      ],
+      "filterFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Alur migrasi"
+        }
+      ],
+      "filterOptions": {
+        "NAMOBJ": {
+          "values": [
+            {
+              "value": "Alur Migrasi Penyu",
+              "count": 1
+            },
+            {
+              "value": "Alur Migrasi Tuna",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": "SBDATA",
+      "classes": [
+        {
+          "value": "Alur Migrasi Penyu",
+          "label": "Alur Migrasi Penyu",
+          "symbol": {
+            "fill": {
+              "color": "#00734C",
+              "opacity": 0.42
+            },
+            "stroke": {
+              "color": "#00734C",
+              "width": 2.2
+            },
+            "badge": {
+              "image": "emf-migrasi-penyu.png",
+              "size": 34
+            }
+          }
+        },
+        {
+          "value": "Alur Migrasi Tuna",
+          "label": "Alur Migrasi Tuna",
+          "symbol": {
+            "fill": {
+              "color": "#00734C",
+              "opacity": 0.34
+            },
+            "stroke": {
+              "color": "#047857",
+              "width": 2.2,
+              "dash": [
+                8,
+                4
+              ]
+            },
+            "badge": {
+              "image": "emf-migrasi-tuna.png",
+              "size": 34
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Alur Migrasi Penyu": 1,
+        "Alur Migrasi Tuna": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 2,
+      "extent": [
+        112.529726,
+        -8.536672,
+        112.832848,
+        -8.470613
+      ],
+      "displayPath": "display/pr-laut-migrasi.geojson",
+      "analysisPath": "analysis/pr-laut-migrasi.geojson",
+      "displayBytes": 2275,
+      "analysisBytes": 24329,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Laut_AlurMigrasi.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-laut-pergaraman",
+      "title": "Zona Pergaraman",
+      "group": "pola-laut",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "FID",
+      "idNote": "Kolom Id bernilai 0 pada kedua fitur (tidak unik); dipakai urutan rekaman (FID).",
+      "classField": "KATEGORI",
+      "nameField": "KATEGORI",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "KATEGORI",
+          "label": "Zona"
+        }
+      ],
+      "searchFields": [
+        "KATEGORI"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Zona Pergaraman",
+          "label": "Pergaraman",
+          "symbol": {
+            "fill": {
+              "color": "#D1E8FF",
+              "opacity": 0.85
+            },
+            "stroke": {
+              "color": "#2D4C8C",
+              "width": 1.8
+            },
+            "pattern": {
+              "image": "emf-pergaraman-pattern.png"
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Zona Pergaraman": 2
+      },
+      "nullClassCount": 0,
+      "featureCount": 2,
+      "extent": [
+        112.572533,
+        -8.438928,
+        112.645095,
+        -8.40517
+      ],
+      "displayPath": "display/pr-laut-pergaraman.geojson",
+      "analysisPath": "analysis/pr-laut-pergaraman.geojson",
+      "displayBytes": 1378,
+      "analysisBytes": 3651,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Laut_ZonaPergaraman.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": "Berkas .prj tidak tersedia pada sumber; CRS WGS 84 / UTM Zone 49S (EPSG:32749) dikonfirmasi dari paket Pola Ruang Laut dan diverifikasi dalam batas koordinat proyek.",
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-laut-pariwisata",
+      "title": "Kawasan Pariwisata Pesisir dan Laut",
+      "group": "pola-laut",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "KATEGORI",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "KATEGORI",
+          "label": "Kawasan"
+        },
+        {
+          "field": "LUAS_HA",
+          "label": "Luas (dihitung dari geometri)",
+          "unit": "ha"
+        }
+      ],
+      "searchFields": [
+        "KATEGORI"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Kawasan Pariwisata Pesisir dan Laut",
+          "label": "Kawasan Pariwisata Pesisir dan Laut",
+          "symbol": {
+            "fill": {
+              "color": "#FFE4EC",
+              "opacity": 0.16
+            },
+            "stroke": {
+              "color": "#E82557",
+              "width": 2.4
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Kawasan Pariwisata Pesisir dan Laut": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 1,
+      "extent": [
+        112.545832,
+        -8.482005,
+        112.815451,
+        -8.38559
+      ],
+      "displayPath": "display/pr-laut-pariwisata.geojson",
+      "analysisPath": "analysis/pr-laut-pariwisata.geojson",
+      "displayBytes": 48297,
+      "analysisBytes": 239241,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Laut_ZonaPariwisata.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-laut-terumbu",
+      "title": "Kawasan Terumbu Karang",
+      "group": "pola-laut",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "KATEGORI",
+      "nameField": "KATEGORI",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "KATEGORI",
+          "label": "Kawasan"
+        },
+        {
+          "field": "LUAS_HA",
+          "label": "Luas (dihitung dari geometri)",
+          "unit": "ha"
+        }
+      ],
+      "searchFields": [
+        "KATEGORI"
+      ],
+      "filterFields": [],
+      "filterOptions": {},
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Kawasan Terumbu Karang",
+          "label": "Kawasan Terumbu Karang",
+          "symbol": {
+            "fill": {
+              "color": "#FAF266",
+              "opacity": 0.74
+            },
+            "stroke": {
+              "color": "#52525B",
+              "width": 1.4
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Kawasan Terumbu Karang": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 1,
+      "extent": [
+        112.551222,
+        -8.466998,
+        112.811872,
+        -8.3836
+      ],
+      "displayPath": "display/pr-laut-terumbu.geojson",
+      "analysisPath": "analysis/pr-laut-terumbu.geojson",
+      "displayBytes": 25635,
+      "analysisBytes": 160675,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Laut_KawasanTerumbuKarang.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": false,
+        "filterReason": "Layer batas referensi ini tidak memiliki kategori filter tematik.",
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-laut-perlindungan",
+      "title": "Zona Perlindungan Alam & Mangrove",
+      "group": "pola-laut",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "SUBZONA",
+      "nameField": "ZONA",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "KAWASAN",
+          "label": "Kawasan"
+        },
+        {
+          "field": "ZONA",
+          "label": "Zona"
+        },
+        {
+          "field": "KODE",
+          "label": "Kode zona"
+        },
+        {
+          "field": "LUAS_HA",
+          "label": "Luas",
+          "unit": "ha"
+        }
+      ],
+      "searchFields": [
+        "ZONA",
+        "KODE",
+        "SUBZONA"
+      ],
+      "filterFields": [
+        {
+          "field": "SUBZONA",
+          "label": "Subzona"
+        }
+      ],
+      "filterOptions": {
+        "SUBZONA": {
+          "values": [
+            {
+              "value": "Ekosistem Mangrove",
+              "count": 1
+            },
+            {
+              "value": "KKP3K",
+              "count": 4
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": "SUMBER",
+      "classes": [
+        {
+          "value": "KKP3K",
+          "label": "KKP3K (Zona Perlindungan Alam)",
+          "symbol": {
+            "fill": {
+              "color": "#E9FFDF",
+              "opacity": 0.58
+            },
+            "stroke": {
+              "color": "#65C466",
+              "width": 2.2
+            }
+          }
+        },
+        {
+          "value": "Ekosistem Mangrove",
+          "label": "Ekosistem Mangrove",
+          "symbol": {
+            "fill": {
+              "color": "#E6D9FF",
+              "opacity": 0.72
+            },
+            "stroke": {
+              "color": "#6B7280",
+              "width": 1.5
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "KKP3K": 4,
+        "Ekosistem Mangrove": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 5,
+      "extent": [
+        112.548264,
+        -8.474832,
+        112.724256,
+        -8.403324
+      ],
+      "displayPath": "display/pr-laut-perlindungan.geojson",
+      "analysisPath": "analysis/pr-laut-perlindungan.geojson",
+      "displayBytes": 21809,
+      "analysisBytes": 65292,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Laut_ZonaPerlindunganAlam.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": "Hanya KKP3K & Ekosistem Mangrove; 5 fitur zona lain (Pelayaran, Pelagis, Budidaya Laut) tidak dipakai (keputusan pemilik)."
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-laut-perikanan",
+      "title": "Zona Perikanan Tangkap & Alur Pelayaran",
+      "group": "pola-laut",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "SUBZONA",
+      "nameField": "ZONA",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "KAWASAN",
+          "label": "Kawasan"
+        },
+        {
+          "field": "ZONA",
+          "label": "Zona"
+        },
+        {
+          "field": "SUBZONA",
+          "label": "Subzona"
+        },
+        {
+          "field": "KODE",
+          "label": "Kode zona"
+        },
+        {
+          "field": "LUAS_HA",
+          "label": "Luas",
+          "unit": "ha"
+        }
+      ],
+      "searchFields": [
+        "ZONA",
+        "SUBZONA",
+        "KODE"
+      ],
+      "filterFields": [
+        {
+          "field": "SUBZONA",
+          "label": "Subzona"
+        },
+        {
+          "field": "KAWASAN",
+          "label": "Kawasan"
+        }
+      ],
+      "filterOptions": {
+        "SUBZONA": {
+          "values": [
+            {
+              "value": "Pelagis",
+              "count": 1
+            },
+            {
+              "value": "Pelayaran",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        },
+        "KAWASAN": {
+          "values": [
+            {
+              "value": "Alur Laut",
+              "count": 1
+            },
+            {
+              "value": "Kawasan Pemanfaatan Umum",
+              "count": 1
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": "SUMBER",
+      "classes": [
+        {
+          "value": "Pelagis",
+          "label": "Perikanan Tangkap — Pelagis",
+          "symbol": {
+            "fill": {
+              "color": "#FFCBEF",
+              "opacity": 0.72
+            },
+            "stroke": {
+              "color": "#FF98DF",
+              "width": 1.3
+            },
+            "pattern": {
+              "image": "emf-pelagis-pattern.png"
+            }
+          }
+        },
+        {
+          "value": "Pelayaran",
+          "label": "Alur Pelayaran",
+          "symbol": {
+            "fill": {
+              "color": "#DBEAFE",
+              "opacity": 0.78
+            },
+            "stroke": {
+              "color": "#1D4ED8",
+              "width": 1.6
+            },
+            "pattern": {
+              "image": "pattern-pelayaran.svg"
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Pelayaran": 1,
+        "Pelagis": 1
+      },
+      "nullClassCount": 0,
+      "featureCount": 2,
+      "extent": [
+        112.50585,
+        -8.664849,
+        112.846299,
+        -8.38559
+      ],
+      "displayPath": "display/pr-laut-perikanan.geojson",
+      "analysisPath": "analysis/pr-laut-perikanan.geojson",
+      "displayBytes": 43098,
+      "analysisBytes": 158240,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Laut.shp",
+        "crsOriginal": "EPSG:32749",
+        "crsNote": null,
+        "filterNote": "Zona Pelagis dan Demersal (OBJECTID 10) digabung (dissolve) ke Zona Perikanan Tangkap Pelagis (ID 9) menjadi 1 objek tunggal (keputusan pemilik)."
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    },
+    {
+      "id": "pr-darat",
+      "title": "Pola Ruang Darat",
+      "group": "pola-darat",
+      "geometry": "polygon",
+      "role": "thematic",
+      "areaType": null,
+      "minzoom": null,
+      "maxzoom": null,
+      "idField": "OBJECTID",
+      "idNote": null,
+      "classField": "NAMOBJ",
+      "nameField": "NAMOBJ",
+      "nameTemplate": null,
+      "label": null,
+      "displayFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Peruntukan ruang"
+        },
+        {
+          "field": "KODKWS",
+          "label": "Kode kawasan"
+        },
+        {
+          "field": "WADMKC",
+          "label": "Kecamatan (atribut sumber)"
+        },
+        {
+          "field": "LUASHA",
+          "label": "Luas",
+          "unit": "ha"
+        },
+        {
+          "field": "KRB_03",
+          "label": "Kawasan rawan bencana"
+        },
+        {
+          "field": "CAGBUD",
+          "label": "Cagar budaya / geopark"
+        }
+      ],
+      "searchFields": [
+        "NAMOBJ",
+        "KODKWS"
+      ],
+      "filterFields": [
+        {
+          "field": "NAMOBJ",
+          "label": "Peruntukan ruang"
+        },
+        {
+          "field": "KRB_03",
+          "label": "Kawasan rawan bencana"
+        }
+      ],
+      "filterOptions": {
+        "NAMOBJ": {
+          "values": [
+            {
+              "value": "Badan Air",
+              "count": 279
+            },
+            {
+              "value": "Cagar Alam",
+              "count": 72
+            },
+            {
+              "value": "Kawasan Hortikultura",
+              "count": 356
+            },
+            {
+              "value": "Kawasan Hutan Lindung",
+              "count": 692
+            },
+            {
+              "value": "Kawasan Hutan Produksi Tetap",
+              "count": 211
+            },
+            {
+              "value": "Kawasan Perikanan Budi Daya",
+              "count": 49
+            },
+            {
+              "value": "Kawasan Perkebunan",
+              "count": 1204
+            },
+            {
+              "value": "Kawasan Perkebunan Rakyat",
+              "count": 29
+            },
+            {
+              "value": "Kawasan Permukiman Perdesaan",
+              "count": 1149
+            },
+            {
+              "value": "Kawasan Permukiman Perkotaan",
+              "count": 148
+            },
+            {
+              "value": "Kawasan Pertahanan dan Keamanan",
+              "count": 12
+            },
+            {
+              "value": "Kawasan Peruntukan Industri",
+              "count": 9
+            },
+            {
+              "value": "Kawasan Peruntukan Pertambangan Batuan",
+              "count": 3
+            },
+            {
+              "value": "Kawasan Tanaman Pangan",
+              "count": 903
+            }
+          ],
+          "nullCount": 0
+        },
+        "KRB_03": {
+          "values": [
+            {
+              "value": "Rawan Bencana Banjir Bandang Resiko Tinggi",
+              "count": 758
+            },
+            {
+              "value": "Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 36
+            },
+            {
+              "value": "Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Kebakaran Hutan Resiko Tinggi",
+              "count": 2
+            },
+            {
+              "value": "Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Longsor Resiko Tinggi",
+              "count": 59
+            },
+            {
+              "value": "Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi",
+              "count": 50
+            },
+            {
+              "value": "Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 22
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi",
+              "count": 461
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Banjir Bandang Resiko Tinggi",
+              "count": 315
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 25
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi",
+              "count": 15
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Banjir Bandang Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 8
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 24
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi",
+              "count": 40
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi, Rawan Bencana Likuefaksi Resiko Tinggi",
+              "count": 4
+            },
+            {
+              "value": "Rawan Bencana Banjir Resiko Tinggi, Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Likuefaksi Resiko Tinggi",
+              "count": 9
+            },
+            {
+              "value": "Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 185
+            },
+            {
+              "value": "Rawan Bencana Likuefaksi Resiko Tinggi",
+              "count": 13
+            },
+            {
+              "value": "Rawan Bencana Longsor Resiko Tinggi",
+              "count": 274
+            },
+            {
+              "value": "Rawan Bencana Longsor Resiko Tinggi, Rawan Bencana Kebakaran Hutan Resiko Tinggi",
+              "count": 3
+            },
+            {
+              "value": "Rawan Bencana Tsunami Resiko Tinggi",
+              "count": 185
+            },
+            {
+              "value": "Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi",
+              "count": 7
+            },
+            {
+              "value": "Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Gempa Bumi Resiko Tinggi, Rawan Bencana Likuefaksi Resiko Tinggi",
+              "count": 1
+            },
+            {
+              "value": "Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Kebakaran Hutan Resiko Tinggi",
+              "count": 21
+            },
+            {
+              "value": "Rawan Bencana Tsunami Resiko Tinggi, Rawan Bencana Likuefaksi Resiko Tinggi",
+              "count": 24
+            },
+            {
+              "value": "Rawan Kebakaran Hutan Resiko Tinggi",
+              "count": 112
+            },
+            {
+              "value": "Tidak Ada",
+              "count": 2463
+            }
+          ],
+          "nullCount": 0
+        }
+      },
+      "sourceField": null,
+      "classes": [
+        {
+          "value": "Badan Air",
+          "label": "Badan Air",
+          "symbol": {
+            "fill": {
+              "color": "#97DBF2",
+              "opacity": 0.82
+            },
+            "stroke": {
+              "color": "#6CB8D4",
+              "width": 0.4
+            }
+          }
+        },
+        {
+          "value": "Cagar Alam",
+          "label": "Cagar Alam",
+          "symbol": {
+            "fill": {
+              "color": "#4646A5",
+              "opacity": 0.82
+            },
+            "stroke": {
+              "color": "#2E2E7A",
+              "width": 0.45
+            }
+          }
+        },
+        {
+          "value": "Kawasan Hortikultura",
+          "label": "Kawasan Hortikultura",
+          "symbol": {
+            "fill": {
+              "color": "#E6FF4B",
+              "opacity": 0.78
+            },
+            "stroke": {
+              "color": "#B8CC33",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Hutan Lindung",
+          "label": "Kawasan Hutan Lindung",
+          "symbol": {
+            "fill": {
+              "color": "#325F28",
+              "opacity": 0.82
+            },
+            "stroke": {
+              "color": "#22431B",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Hutan Produksi Tetap",
+          "label": "Kawasan Hutan Produksi Tetap",
+          "symbol": {
+            "fill": {
+              "color": "#69B437",
+              "opacity": 0.8
+            },
+            "stroke": {
+              "color": "#4E8A26",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Perikanan Budi Daya",
+          "label": "Kawasan Perikanan Budi Daya",
+          "symbol": {
+            "fill": {
+              "color": "#FFFFFF",
+              "opacity": 0.85
+            },
+            "stroke": {
+              "color": "#81E2FF",
+              "width": 1.6
+            }
+          }
+        },
+        {
+          "value": "Kawasan Perkebunan",
+          "label": "Kawasan Perkebunan",
+          "symbol": {
+            "fill": {
+              "color": "#AFAF37",
+              "opacity": 0.78
+            },
+            "stroke": {
+              "color": "#858524",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Perkebunan Rakyat",
+          "label": "Kawasan Perkebunan Rakyat",
+          "symbol": {
+            "fill": {
+              "color": "#9BDC9B",
+              "opacity": 0.8
+            },
+            "stroke": {
+              "color": "#6FB06F",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Permukiman Perdesaan",
+          "label": "Kawasan Permukiman Perdesaan",
+          "symbol": {
+            "fill": {
+              "color": "#EB9B3C",
+              "opacity": 0.82
+            },
+            "stroke": {
+              "color": "#BE7622",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Permukiman Perkotaan",
+          "label": "Kawasan Permukiman Perkotaan",
+          "symbol": {
+            "fill": {
+              "color": "#F59B1E",
+              "opacity": 0.84
+            },
+            "stroke": {
+              "color": "#C2750B",
+              "width": 0.35
+            }
+          }
+        },
+        {
+          "value": "Kawasan Pertahanan dan Keamanan",
+          "label": "Kawasan Pertahanan dan Keamanan",
+          "symbol": {
+            "fill": {
+              "color": "#9B00FF",
+              "opacity": 0.8
+            },
+            "stroke": {
+              "color": "#6B00B3",
+              "width": 0.5
+            }
+          }
+        },
+        {
+          "value": "Kawasan Peruntukan Industri",
+          "label": "Kawasan Peruntukan Industri",
+          "symbol": {
+            "fill": {
+              "color": "#690000",
+              "opacity": 0.85
+            },
+            "stroke": {
+              "color": "#450000",
+              "width": 0.5
+            }
+          }
+        },
+        {
+          "value": "Kawasan Peruntukan Pertambangan Batuan",
+          "label": "Kawasan Peruntukan Pertambangan Batuan",
+          "symbol": {
+            "fill": {
+              "color": "#5F7391",
+              "opacity": 0.84
+            },
+            "stroke": {
+              "color": "#3F4E63",
+              "width": 0.5
+            }
+          }
+        },
+        {
+          "value": "Kawasan Tanaman Pangan",
+          "label": "Kawasan Tanaman Pangan",
+          "symbol": {
+            "fill": {
+              "color": "#C8F546",
+              "opacity": 0.78
+            },
+            "stroke": {
+              "color": "#9BC22B",
+              "width": 0.35
+            }
+          }
+        }
+      ],
+      "classCounts": {
+        "Badan Air": 279,
+        "Cagar Alam": 72,
+        "Kawasan Hortikultura": 356,
+        "Kawasan Hutan Lindung": 692,
+        "Kawasan Hutan Produksi Tetap": 211,
+        "Kawasan Perikanan Budi Daya": 49,
+        "Kawasan Perkebunan": 1204,
+        "Kawasan Perkebunan Rakyat": 29,
+        "Kawasan Permukiman Perdesaan": 1149,
+        "Kawasan Permukiman Perkotaan": 148,
+        "Kawasan Pertahanan dan Keamanan": 12,
+        "Kawasan Peruntukan Industri": 9,
+        "Kawasan Peruntukan Pertambangan Batuan": 3,
+        "Kawasan Tanaman Pangan": 903
+      },
+      "nullClassCount": 0,
+      "featureCount": 5116,
+      "extent": [
+        112.553002,
+        -8.463947,
+        112.808515,
+        -8.225735
+      ],
+      "displayPath": "display/pr-darat.geojson",
+      "analysisPath": "analysis/pr-darat.geojson",
+      "displayBytes": 3365038,
+      "analysisBytes": 6742523,
+      "metadata": {
+        "source": "Kelompok 1 Kelas C Studio Pesisir PWK ITS, 2026",
+        "license": "Tampil saja, untuk keperluan akademik",
+        "dataDate": null,
+        "updatePeriod": null,
+        "sourceFile": "Pola_Ruang_Darat.shp",
+        "crsOriginal": "EPSG:4326",
+        "crsNote": null,
+        "filterNote": null
+      },
+      "capabilities": {
+        "searchable": true,
+        "searchReason": null,
+        "identifiable": true,
+        "identifyReason": null,
+        "filterable": true,
+        "filterReason": null,
+        "summarizable": true,
+        "summarizeReason": null,
+        "downloadable": false,
+        "downloadReason": "Izin data saat ini: Tampil saja, untuk keperluan akademik.",
+        "printable": false,
+        "printReason": "Ekspor cetak A4 dijadwalkan pada Rilis 1.1."
+      }
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "reportPath": "validation-report.json",
+    "summary": {
+      "totalLayers": 20,
+      "passedLayers": 20,
+      "failedLayers": 0,
+      "totalFeatures": 13997,
+      "searchEntries": 5291,
+      "areasCount": 56
+    }
+  },
+  "publishedAt": "2026-12-08T19:49:38.409Z"
+}

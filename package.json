@@ -1,0 +1,45 @@
+{
+  "name": "webgis-tematik-pesisir-malang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebGIS Tematik — Atlas Pesisir Malang (Gedangan–Sumbermanjing Wetan). Rilis 1: F15, F01–F08.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:pages": "tsc -b && vite build && node scripts/package-pages.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "gis:inventory": "node scripts/gis/inventory.mjs",
+    "gis:build": "node scripts/gis/build-release.mjs",
+    "gis:publish": "node scripts/gis/publish.mjs",
+    "gis:rollback": "node scripts/gis/rollback.mjs",
+    "gis:status": "node scripts/gis/status.mjs"
+  },
+  "dependencies": {
+    "@turf/area": "^7.5.1",
+    "@turf/bbox": "^7.5.1",
+    "@turf/bbox-clip": "^7.5.1",
+    "@turf/boolean-intersects": "^7.5.1",
+    "@turf/boolean-point-in-polygon": "^7.5.1",
+    "@turf/helpers": "^7.5.1",
+    "@turf/intersect": "^7.5.1",
+    "@turf/length": "^7.5.1",
+    "@turf/point-on-feature": "^7.5.1",
+    "maplibre-gl": "^6.21.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "proj4": "^2.23.0",
+    "shapefile": "^0.6.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

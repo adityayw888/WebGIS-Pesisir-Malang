@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mengalihkan — Atlas Pesisir Malang</title>
+    <script>
+      (function () {
+        var path = window.location.pathname || '/';
+        var search = window.location.search || '';
+        // If someone opened .../peta?... directly without #, rewrite cleanly to .../#/peta?...
+        if (/\/peta\/?$/i.test(path)) {
+          var base = path.replace(/\/peta\/?$/i, '/');
+          window.location.replace(base + '#/peta' + search);
+        } else {
+          window.location.replace('./#/');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Mengalihkan ke <a href="./#/">Atlas Pesisir Malang</a>…</p>
+  </body>
+</html>
